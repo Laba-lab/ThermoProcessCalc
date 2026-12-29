@@ -2,9 +2,7 @@
 
 Thermodynamic process calculator for ideal gases (desktop program for Windows, macOS and Linux).
 
-Part of the **ThermoCalc** family of thermodynamic calculators by Josip Labetic: process calculator, ideal-gas cycles ([ThermoCycleCalc](../../../ThermoCycleCalc)), Rankine ([ThermoRankineCalc](../../../ThermoRankineCalc)) and refrigeration ([ThermoRefrigCalc](../../../ThermoRefrigCalc)). A browser version of this calculator is in the ThermoCalc web app: [
-](https://thermocalc-lab.streamlit.app)
-
+Part of the **ThermoCalc** family of thermodynamic calculators by Josip Labetic: process calculator, ideal-gas cycles ([ThermoCycleCalc](../../../ThermoCycleCalc)), Rankine ([ThermoRankineCalc](../../../ThermoRankineCalc)) and refrigeration ([ThermoRefrigCalc](../../../ThermoRefrigCalc)). A browser version of this calculator is in the ThermoCalc web app: https://thermocalc-lab.streamlit.app
 ## Download
 
 Windows users do not need Python: download `ThermoProcessCalc_v2.5.exe` from the [latest release](../../releases/latest) and run it. The file is not signed, so Windows may show a warning on the first start (More info, then Run anyway).
